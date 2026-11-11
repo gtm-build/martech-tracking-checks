@@ -1,0 +1,4 @@
+# Only the scripts in takeover/ that call Google APIs need these.
+# The checks in checks/ and the Bing and secret scripts use the Python standard library only.
+google-api-python-client
+google-auth

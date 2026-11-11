@@ -1,0 +1,27 @@
+{
+  "hosts": ["www.example.com"],
+  "campaign_pattern": "^(20[2-9][0-9])(0[1-9]|1[0-2])_[a-z0-9]+_[a-z0-9]+_[a-z0-9]+$",
+  "rejected_sources": {
+    "meta": "use facebook or instagram (meta is not on Google's source list, so it lands in Paid Other)"
+  },
+  "pairs": [
+    ["lemlist", "email", "Email"],
+    ["newsletter", "email", "Email"],
+    ["linkedin", "social", "Organic Social"],
+    ["linkedin", "paid_social", "Paid Social"],
+    ["facebook", "social", "Organic Social"],
+    ["facebook", "paid_social", "Paid Social"],
+    ["instagram", "social", "Organic Social"],
+    ["instagram", "paid_social", "Paid Social"],
+    ["tiktok", "paid_social", "Paid Social"],
+    ["google", "cpc", "Paid Search"],
+    ["bing", "cpc", "Paid Search"],
+    ["google", "display", "Display"],
+    ["google", "organic", "Organic Search"],
+    ["partner", "referral", "Referral"],
+    ["whatsapp", "whatsapp", "Organic Social"],
+    ["sms", "sms", "SMS"],
+    ["print", "qr", "Unassigned"],
+    ["print", "print", "Unassigned"]
+  ]
+}

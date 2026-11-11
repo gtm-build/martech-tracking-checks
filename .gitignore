@@ -1,0 +1,24 @@
+# Secrets and local settings
+.env
+.env.*
+*.key
+*.pem
+*-key.json
+service-account*.json
+
+# Capture files, snapshots and exports from a takeover run
+.playwright-mcp/
+captures/
+exports/
+
+# Logs, databases and caches
+*.log
+*.db
+*.sqlite
+*.sqlite3
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/

@@ -1,0 +1,4 @@
+# Invented campaign links for the --file test. Lines starting with # and blank lines are skipped.
+
+https://www.example.com/events?utm_source=linkedin&utm_medium=social&utm_campaign=202611_webinar_all_post1
+https://www.example.com/?utm_source=Linkedin&utm_medium=social&utm_campaign=202611_webinar_all_post1
